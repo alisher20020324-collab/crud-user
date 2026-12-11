@@ -13,7 +13,7 @@ export default function App() {
     <main className="page">
       <header className="top">
         <div>
-          <h1>Foydalanuvchilar</h1>
+          <h1>Alisher</h1>
           <p className="muted">{loading ? 'Yuklanmoqda...' : `Jami: ${users.length} ta`}</p>
         </div>
         <button className="btn btn-primary" onClick={() => setFormState({ user: null })}>+ Qo'shish</button>
